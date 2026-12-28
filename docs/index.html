@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07152b">
+  <title>Signal Quest · Mohit Kumar Thakur</title>
+  <meta name="description" content="Explore Mohit's projects in three short illustrated puzzles about drone networks, evidence and realtime messaging.">
+  <meta property="og:image" content="https://mohit-kumar-thakur.github.io/Mohit-Kumar-Thakur/art/courier.webp">
+  <link rel="stylesheet" href="quest.css">
+  <script defer src="quest.js"></script>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="#top"><span aria-hidden="true">◈</span> SIGNAL QUEST</a>
+    <div><a href="#chapters">Chapters</a><a href="#about">About</a><a href="https://github.com/Mohit-Kumar-Thakur">GitHub ↗</a></div>
+  </nav>
+</header>
+<main class="wrap">
+  <div class="cover">
+    <img src="art/courier.webp" alt="Mohit Kumar Thakur and a small fox overlooking the mountain relay station." width="2172" height="724" fetchpriority="high">
+  </div>
+  <div class="heading" id="chapters">
+    <div><div class="eyebrow">Vol. 01 &nbsp; / &nbsp; The fox courier</div>
+      <h1>Choose your chapter</h1>
+      <p>Help Kiri deliver three messages. Collect all three seals to reveal the final scene.</p>
+    </div>
+    <div class="progress"><div class="seals" aria-hidden="true"><i></i><i></i><i></i></div><strong id="progress" aria-live="polite">0 / 3 seals</strong></div>
+  </div>
+  <noscript>Turn on JavaScript for the puzzles. You can browse all three projects using the links below.</noscript>
+  <div class="shelf">
+    <article>
+      <a class="card" href="#sky" aria-haspopup="dialog">
+        <img src="art/sky.webp" width="1254" height="1254" alt="A white fox riding a drone">
+        <span class="tag">01 &nbsp; / &nbsp; NETWORKS</span>
+        <span class="name">Sky Relay <b>↗</b></span>
+      </a>
+      <p>Get across the valley before the signal fades.</p>
+      <a href="https://github.com/Mohit-Kumar-Thakur/intent-aware-hybrid-rf-vlc-routing">Hybrid routing ↗</a>
+    </article>
+    <article>
+      <a class="card" href="#archive" aria-haspopup="dialog">
+        <img src="art/archive.webp" width="1254" height="1254" alt="A golden circle above an open grimoire">
+        <span class="tag">02 &nbsp; / &nbsp; AI AGENTS</span>
+        <span class="name">The Archive <b>↗</b></span>
+      </a>
+      <p>Find the records that back up a claim.</p>
+      <a href="https://github.com/Mohit-Kumar-Thakur/ai-research-agent">AI Research Agent ↗</a>
+    </article>
+    <article>
+      <a class="card" href="#rescue" aria-haspopup="dialog">
+        <img src="art/rescue.webp" width="1254" height="1254" alt="An ambulance racing down a neon street">
+        <span class="tag">03 &nbsp; / &nbsp; REAL TIME</span>
+        <span class="name">Night Shift <b>↗</b></span>
+      </a>
+      <p>Put a scrambled dispatch back in order.</p>
+      <a href="https://github.com/Mohit-Kumar-Thakur/ResQRoute">ResQRoute ↗</a>
+    </article>
+  </div>
+  <aside id="checkpoint">
+    <div><strong id="endingLabel">Epilogue locked</strong><span id="memory">Progress stays in this browser.</span></div>
+    <a href="#ending" class="primary" id="finish" hidden>Read the epilogue →</a>
+    <button id="reset" hidden>Reset progress</button>
+  </aside>
+  <section id="about">
+    <div class="eyebrow">Creator notes</div>
+    <h2>I’m Mohit Kumar Thakur.</h2>
+    <p>I study electronics and communication engineering at the University of Delhi, with a minor in AI and machine learning. My research at IIIT Delhi looks at how vehicles and drones can share data using radio and visible light. I also build tools for research and real-time coordination. ResQRoute took first place at Astraaya 1.0.</p>
+    <p>These puzzles use small examples inspired by my projects. For actual packet counts, <a href="https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/">try the routing simulator’s replay ↗</a></p>
+    <details>
+      <summary>Inside the artwork</summary>
+      <p>The scarf, companion and collectible seals nod to Naruto, Pokémon and Dragon Ball. The grimoire, apple, golden circle and violet fire draw on Black Clover, Death Note, Fullmetal Alchemist: Brotherhood and Jujutsu Kaisen. The light trails and rain borrow their energy from Demon Slayer and Cyberpunk: Edgerunners. The last stop takes its quiet from Frieren.</p>
+      <p>Kiri and the artwork are original AI-generated illustrations.</p>
+    </details>
+  </section>
+</main>
+<footer class="wrap">
+  <a href="https://my-portfolio-three-tan-43.vercel.app">Portfolio ↗</a>
+  <a href="https://www.linkedin.com/in/mohitkumarthakur/">LinkedIn ↗</a>
+  <a href="mailto:mohitiit2005@gmail.com">Email ↗</a>
+  <a href="#top">↑ Top</a>
+</footer>
+<dialog aria-labelledby="title">
+  <button class="close" aria-label="Close chapter">×</button>
+  <div id="panel">
+    <div class="scene"><img id="illustration" alt=""></div>
+    <div class="copy">
+      <div id="chapter" class="eyebrow"></div>
+      <h2 id="title" tabindex="-1"></h2>
+      <p id="prompt"></p>
+      <div id="task"></div>
+      <p role="status" id="feedback"></p>
+      <div class="action">
+        <a class="primary" id="next" hidden></a>
+        <button id="retry">Try again</button>
+        <a id="source"></a>
+      </div>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>

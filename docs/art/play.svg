@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 62" width="380" height="62" role="img" aria-label="Play Signal Quest">
+  <style>
+    @media (prefers-reduced-motion:no-preference){#arrow{animation:step 1.5s ease-in-out infinite}}
+    @keyframes step{50%{transform:translateX(6px)}}
+  </style>
+  <path fill="#f5451b" d="M26 7h353l-19 54H7z"/>
+  <path stroke="#061730" stroke-width="3" fill="#ffbd45" d="M20 2h350l-17 51H3z"/>
+  <path fill="#061730" d="M21 2h65L67 52H4z"/>
+  <path id="arrow" fill="#fff9eb" d="M32 15v25l23-13z"/>
+  <text x="98" y="36" fill="#061730" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="23" font-style="italic" letter-spacing=".8">PLAY SIGNAL QUEST</text>
+  <path stroke="#061730" stroke-width="4" d="M340 14l-9 27m18-27l-9 27"/>
+</svg>
