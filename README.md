@@ -26,13 +26,11 @@ I’m **Mohit**. I build networks that switch between radio and light, AI tools 
   <br><sub>Pick a chapter. Solve three puzzles to unlock the final illustration.</sub>
 </p>
 
-<table>
-  <tr>
-    <td width="33%" align="center"><a href="https://mohit-kumar-thakur.github.io/Mohit-Kumar-Thakur/#sky"><img width="100%" src="docs/art/sky.webp" alt="Play Sky Relay, the routing puzzle"></a><br><a href="https://mohit-kumar-thakur.github.io/Mohit-Kumar-Thakur/#sky"><b>01 · Sky Relay</b></a></td>
-    <td width="33%" align="center"><a href="https://mohit-kumar-thakur.github.io/Mohit-Kumar-Thakur/#archive"><img width="100%" src="docs/art/archive.webp" alt="Play The Archive, the evidence puzzle"></a><br><a href="https://mohit-kumar-thakur.github.io/Mohit-Kumar-Thakur/#archive"><b>02 · The Archive</b></a></td>
-    <td width="33%" align="center"><a href="https://mohit-kumar-thakur.github.io/Mohit-Kumar-Thakur/#rescue"><img width="100%" src="docs/art/rescue.webp" alt="Play Night Shift, the dispatch puzzle"></a><br><a href="https://mohit-kumar-thakur.github.io/Mohit-Kumar-Thakur/#rescue"><b>03 · Night Shift</b></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://mohit-kumar-thakur.github.io/Mohit-Kumar-Thakur/#sky"><img width="32%" src="art/sky.webp" alt="01 · Play Sky Relay, the routing puzzle"></a>
+  <a href="https://mohit-kumar-thakur.github.io/Mohit-Kumar-Thakur/#archive"><img width="32%" src="art/archive.webp" alt="02 · Play The Archive, the evidence puzzle"></a>
+  <a href="https://mohit-kumar-thakur.github.io/Mohit-Kumar-Thakur/#rescue"><img width="32%" src="art/rescue.webp" alt="03 · Play Night Shift, the dispatch puzzle"></a>
+</p>
 
 ## Behind the chapters
 
@@ -89,7 +87,7 @@ I’m exploring LangGraph and quantum machine learning. My milestones include a 
 <details>
 <summary><b>🍁 Spot the anime references</b> · Ten inspirations behind Signal Quest</summary>
 
-![Mohit and Kiri overlooking the relay station](docs/art/courier.webp)
+[![Mohit and Kiri overlooking the relay station](art/cover.webp)](docs/art/courier.webp)
 
 | Look closely at… | What inspired it |
 |---|---|

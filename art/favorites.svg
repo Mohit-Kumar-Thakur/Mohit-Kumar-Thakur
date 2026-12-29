@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 91" width="1200" height="273" role="img">
 <title>Fan portraits of Naruto, Hinata, Pikachu, Eevee and Gengar</title>
-<g transform="translate(0 0)">
+<defs><clipPath id="portrait"><rect x="1" width="78" height="91" rx="8"/></clipPath></defs>
+<g transform="translate(0 0)" clip-path="url(#portrait)">
 <path fill="#b63225" d="M1 0H79V91H1Z"/>
 <path fill="#ff713d" d="M1 0H79V14L1 68Z"/>
 <path fill="#ffe6c6" opacity=".25" d="M1 53L79 1V4L1 57ZM1 60L79 8V9L1 61ZM1 0H32L1 17Z"/>
@@ -24,7 +25,7 @@
 <path fill="#091329" d="M1 68H79V91H1Z"/>
 <path fill="#ff713d" d="M1 68H79V69H1Z"/>
 <text x="40" y="83.5" font-size="10" fill="#fff4da" text-anchor="middle" font-weight="bold" font-family="Consolas,monospace" letter-spacing=".8">NARUTO</text></g>
-<g transform="translate(80 0)">
+<g transform="translate(80 0)" clip-path="url(#portrait)">
 <path fill="#645cbc" d="M1 0H79V91H1Z"/>
 <path fill="#9b92ed" d="M1 0H79V14L1 68Z"/>
 <path fill="#ffe6c6" opacity=".25" d="M1 53L79 1V4L1 57ZM1 60L79 8V9L1 61ZM1 0H32L1 17Z"/>
@@ -51,7 +52,7 @@
 <path fill="#091329" d="M1 68H79V91H1Z"/>
 <path fill="#9b92ed" d="M1 68H79V69H1Z"/>
 <text x="40" y="83.5" font-size="10" fill="#fff4da" text-anchor="middle" font-weight="bold" font-family="Consolas,monospace" letter-spacing=".8">HINATA</text></g>
-<g transform="translate(160 0)">
+<g transform="translate(160 0)" clip-path="url(#portrait)">
 <path fill="#ee8224" d="M1 0H79V91H1Z"/>
 <path fill="#ffbd28" d="M1 0H79V14L1 68Z"/>
 <path fill="#ffe6c6" opacity=".25" d="M1 53L79 1V4L1 57ZM1 60L79 8V9L1 61ZM1 0H32L1 17Z"/>
@@ -70,7 +71,7 @@
 <path fill="#091329" d="M1 68H79V91H1Z"/>
 <path fill="#ffbd28" d="M1 68H79V69H1Z"/>
 <text x="40" y="83.5" font-size="10" fill="#fff4da" text-anchor="middle" font-weight="bold" font-family="Consolas,monospace" letter-spacing=".8">PIKACHU</text></g>
-<g transform="translate(240 0)">
+<g transform="translate(240 0)" clip-path="url(#portrait)">
 <path fill="#b74054" d="M1 0H79V91H1Z"/>
 <path fill="#ff937d" d="M1 0H79V14L1 68Z"/>
 <path fill="#ffe6c6" opacity=".25" d="M1 53L79 1V4L1 57ZM1 60L79 8V9L1 61ZM1 0H32L1 17Z"/>
@@ -89,7 +90,7 @@
 <path fill="#091329" d="M1 68H79V91H1Z"/>
 <path fill="#ff937d" d="M1 68H79V69H1Z"/>
 <text x="40" y="83.5" font-size="10" fill="#fff4da" text-anchor="middle" font-weight="bold" font-family="Consolas,monospace" letter-spacing=".8">EEVEE</text></g>
-<g transform="translate(320 0)">
+<g transform="translate(320 0)" clip-path="url(#portrait)">
 <path fill="#6734ad" d="M1 0H79V91H1Z"/>
 <path fill="#b379ef" d="M1 0H79V14L1 68Z"/>
 <path fill="#ffe6c6" opacity=".25" d="M1 53L79 1V4L1 57ZM1 60L79 8V9L1 61ZM1 0H32L1 17Z"/>

@@ -3,10 +3,10 @@
     @media (prefers-reduced-motion:no-preference){#arrow{animation:step 1.5s ease-in-out infinite}}
     @keyframes step{50%{transform:translateX(6px)}}
   </style>
-  <path fill="#f5451b" d="M26 7h353l-19 54H7z"/>
-  <path stroke="#061730" stroke-width="3" fill="#ffbd45" d="M20 2h350l-17 51H3z"/>
-  <path fill="#061730" d="M21 2h65L67 52H4z"/>
-  <path id="arrow" fill="#fff9eb" d="M32 15v25l23-13z"/>
+  <rect x="10" y="8" width="368" height="53" rx="26.5" fill="#f5451b"/>
+  <rect x="2" y="2" width="369" height="52" rx="26" stroke="#061730" stroke-width="3" fill="#ffbd45"/>
+  <rect x="2" y="2" width="73" height="52" rx="26" fill="#061730"/>
+  <path id="arrow" fill="#fff9eb" stroke="#fff9eb" stroke-width="4" stroke-linejoin="round" d="M31 18v20l17-10z"/>
   <text x="88" y="35" textLength="227" lengthAdjust="spacingAndGlyphs" fill="#061730" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="22" font-style="italic">PLAY SIGNAL QUEST</text>
-  <path stroke="#061730" stroke-width="4" d="M340 14l-9 27m18-27l-9 27"/>
+  <path stroke="#061730" stroke-width="4" stroke-linecap="round" d="M340 16l-8 24m17-24l-8 24"/>
 </svg>
