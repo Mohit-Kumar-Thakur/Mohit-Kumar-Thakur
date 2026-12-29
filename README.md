@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mohit-kumar-thakur.github.io/Mohit-Kumar-Thakur/"><img width="100%" src="docs/art/courier.webp" alt="Mohit Kumar Thakur and a fox courier above the city. Play Signal Quest."></a>
+  <a href="https://mohit-kumar-thakur.github.io/Mohit-Kumar-Thakur/"><img width="100%" src="docs/art/run.svg" alt="Mohit Kumar Thakur — Kiri the fox runs across the rooftops at sunset."></a>
 </p>
 
 <p align="center">
@@ -15,6 +15,11 @@
 </p>
 
 I’m **Mohit**. I build networks that switch between radio and light, AI tools that show their sources, and apps that help people coordinate in real time. My favorite question right now is **what happens when a drone loses sight of the next car?**
+
+<p align="center">
+  <img width="100%" src="art/favorites.svg" alt="My anime favorites in pixel art — Naruto Uzumaki, Hinata Hyuga, Pikachu, Eevee and Gengar.">
+  <br><sub>After hours &nbsp; / &nbsp; My anime favorites in pixel art</sub>
+</p>
 
 <p align="center">
   <a href="https://mohit-kumar-thakur.github.io/Mohit-Kumar-Thakur/"><img width="330" src="docs/art/play.svg" alt="Play Signal Quest"></a>
@@ -83,6 +88,8 @@ I’m exploring LangGraph and quantum machine learning. My milestones include a 
 
 <details>
 <summary><b>🍁 Spot the anime references</b> · Ten inspirations behind Signal Quest</summary>
+
+![Mohit and Kiri overlooking the relay station](docs/art/courier.webp)
 
 | Look closely at… | What inspired it |
 |---|---|
